@@ -26,3 +26,5 @@
 ## Auto-Synced from Code
 - Support automatic markdown synchronization.
 - Exclude sensitive credentials and tokens.
+
+<!-- pr-ready -->
